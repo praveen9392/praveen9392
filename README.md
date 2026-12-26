@@ -68,34 +68,11 @@ pip install unified-file-reader
 
 ## 🛠️ Tech Stack
 
-**AI Systems, Agents & RAG**
-<p>
-  <img src="https://img.shields.io/badge/LLM_Agents-0f172a?style=for-the-badge&logo=openai&logoColor=5eead4" alt="LLM Agents" />
-  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/MCP-0d9488?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/FAISS_%26_ChromaDB-1e293b?style=for-the-badge&logo=databricks&logoColor=5eead4" alt="Vector Search" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-</p>
-
-**Backend, Databases & Production**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black" alt="Ruff" />
-  <img src="https://img.shields.io/badge/Black-000000?style=for-the-badge&logo=python&logoColor=white" alt="Black" />
-  <img src="https://img.shields.io/badge/Pylint-4B8BBE?style=for-the-badge&logo=python&logoColor=white" alt="Pylint" />
-  <img src="https://img.shields.io/badge/Alembic-6BA539?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="Alembic" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **AI Systems, Agents & RAG** | ![LLM Agents](https://img.shields.io/badge/LLM_Agents-0f172a?style=flat-square&logo=openai&logoColor=5eead4) ![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-0d9488?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![FAISS & ChromaDB](https://img.shields.io/badge/FAISS_%26_ChromaDB-1e293b?style=flat-square&logo=databricks&logoColor=5eead4) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Backend & Databases** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-6BA539?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **DevOps, Testing & Quality** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black) ![Black](https://img.shields.io/badge/Black-000000?style=flat-square&logo=python&logoColor=white) ![Pylint](https://img.shields.io/badge/Pylint-4B8BBE?style=flat-square&logo=python&logoColor=white) |
 
 **AI-Native Workflow:** Spec-driven development with Claude Code, Codex, Antigravity, Devin & OpenCode.
 
@@ -103,11 +80,11 @@ pip install unified-file-reader
 
 ## 🏅 Certifications
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Professional_ML_Engineer_(2025)-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Professional ML Engineer" />
-  <img src="https://img.shields.io/badge/Claude_101_·_Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude 101 Anthropic" />
-  <img src="https://img.shields.io/badge/Python_Programming_·_Microsoft_(2022)-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Python" />
-</p>
+| Certification | Issuer | Year |
+| :--- | :--- | :---: |
+| ![Google](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) **Professional Machine Learning Engineer** | Google | 2025 |
+| ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude 101** | Anthropic | — |
+| ![Microsoft](https://img.shields.io/badge/Microsoft-00A4EF?style=flat-square&logo=microsoft&logoColor=white) **Introduction to Python Programming** | Microsoft | 2022 |
 
 <br/>
 
