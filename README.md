@@ -82,8 +82,8 @@ pip install unified-file-reader
 
 | Certification | Issuer | Year |
 | :--- | :--- | :---: |
+| ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude 101** | Anthropic | 2026 |
 | ![Google](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) **Professional Machine Learning Engineer** | Google | 2025 |
-| ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude 101** | Anthropic | — |
 | ![Microsoft](https://img.shields.io/badge/Microsoft-00A4EF?style=flat-square&logo=microsoft&logoColor=white) **Introduction to Python Programming** | Microsoft | 2022 |
 
 <br/>
